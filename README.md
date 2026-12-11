@@ -72,4 +72,4 @@ This project uses historical observational data. Predictive results require furt
 
 ## AI Usage Disclosure
 
-OpenAI ChatGPT was used to assist with coding, debugging, analytical explanations, dashboard development, and report preparation. AI-assisted outputs were reviewed and adapted by the student. Further details are provided in the report appendix.
+OpenAI ChatGPT was used to assist with coding, debugging, and dashboard development. AI-assisted outputs were reviewed and adapted by the student. Further details are provided in the report appendix.
