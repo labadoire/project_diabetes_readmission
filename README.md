@@ -4,7 +4,7 @@
 
 - **Name:** Jessica Gracia
 - **Student ID:** 2802435304
-- **Class:** [Insert class]
+- **Class:** LA18
 - **Course:** Enterprise Analytics
 - **University:** BINUS University
 
