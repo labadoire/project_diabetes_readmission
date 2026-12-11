@@ -37,8 +37,8 @@ This project applies descriptive, predictive, and prescriptive analytics to hist
 
 ## Dashboard
 
-- **Live Dashboard:** [Insert public dashboard URL]
-- **Local Dashboard:** dashboard/dashboard.html
+- **Live Dashboard:** [(https://projectdiabetesreadmission-dashboar.vercel.app/)](https://projectdiabetesreadmission-dashboar.vercel.app/)
+- **Local Dashboard:** dashboard/index.html
 
 The interactive dashboard provides descriptive filters, predictive model comparisons, and follow-up capacity simulations.
 
